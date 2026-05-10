@@ -1,0 +1,30 @@
+# Visual Studio build outputs
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+*.idb
+*.exp
+*.lib
+
+# Visual Studio user files
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+.vs/
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build directories
+[Bb]in/
+[Oo]bj/
