@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 456">
+  <!-- Quiz icon: stylized Q with checkmark -->
+  <g transform="translate(228,228)">
+    <!-- Letter Q circle -->
+    <circle cx="0" cy="-20" r="110" fill="none" stroke="white" stroke-width="32"/>
+    <!-- Q tail -->
+    <line x1="50" y1="50" x2="110" y2="110" stroke="white" stroke-width="32" stroke-linecap="round"/>
+    <!-- Checkmark inside -->
+    <polyline points="-35,0 -10,25 40,-30" fill="none" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

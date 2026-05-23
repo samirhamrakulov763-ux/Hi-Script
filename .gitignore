@@ -28,3 +28,11 @@ ipch/
 # Build directories
 [Bb]in/
 [Oo]bj/
+
+# MAUI / .NET intermediate
+*.binlog
+*.cache
+*.csproj.FileListAbsolute.txt
+
+# Workspace
+/tmp/

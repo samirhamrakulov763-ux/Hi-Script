@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:QuizApp.ViewModels"
+             xmlns:models="clr-namespace:QuizApp.Models"
+             xmlns:controls="clr-namespace:QuizApp.Controls"
+             x:Class="QuizApp.Views.SubjectsPage"
+             x:DataType="vm:SubjectsViewModel"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{AppThemeBinding Light={StaticResource AppBackgroundLight}, Dark={StaticResource AppBackgroundDark}}">
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="24">
+
+                <!-- Header -->
+                <Grid ColumnDefinitions="*,Auto" Margin="0,48,0,8">
+                    <VerticalStackLayout Grid.Column="0" Spacing="6">
+                        <Label Text="👋 Привет!"
+                               FontSize="16"
+                               TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}"/>
+                        <Label Text="Выбери предмет"
+                               FontSize="28"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"/>
+                        <Label Text="Проверь свои знания прямо сейчас"
+                               FontSize="14"
+                               TextColor="{AppThemeBinding Light={StaticResource TextMutLight}, Dark={StaticResource TextMutDark}}"
+                               Margin="0,4,0,0"/>
+                    </VerticalStackLayout>
+
+                    <!-- Theme Toggle Button -->
+                    <Border Grid.Column="1"
+                            WidthRequest="44"
+                            HeightRequest="44"
+                            Padding="0"
+                            BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLightLight}, Dark={StaticResource SurfaceBgLightDark}}"
+                            StrokeThickness="0"
+                            VerticalOptions="Start">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="14"/>
+                        </Border.StrokeShape>
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnThemeToggleTapped"/>
+                        </Border.GestureRecognizers>
+                        <Label Text="{AppThemeBinding Light=🌙, Dark=☀️}"
+                               FontSize="22"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center"/>
+                    </Border>
+                </Grid>
+
+                <!-- Subject Cards -->
+                <CollectionView ItemsSource="{Binding Subjects}"
+                                SelectionMode="None">
+                    <CollectionView.ItemsLayout>
+                        <LinearItemsLayout Orientation="Vertical" ItemSpacing="14"/>
+                    </CollectionView.ItemsLayout>
+
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate x:DataType="models:Subject">
+                            <Border StrokeThickness="0"
+                                    Padding="0"
+                                    HeightRequest="120"
+                                    BackgroundColor="Transparent">
+                                <Border.StrokeShape>
+                                    <RoundRectangle CornerRadius="20"/>
+                                </Border.StrokeShape>
+
+                                <Border.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SubjectsViewModel}}, Path=SelectSubjectCommand}"
+                                                         CommandParameter="{Binding .}"/>
+                                </Border.GestureRecognizers>
+
+                                <Grid>
+                                    <!-- Gradient Background -->
+                                    <Border StrokeThickness="0">
+                                        <Border.StrokeShape>
+                                            <RoundRectangle CornerRadius="20"/>
+                                        </Border.StrokeShape>
+                                        <Border.Background>
+                                            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                                <GradientStop Color="{Binding GradientStart}" Offset="0.0"/>
+                                                <GradientStop Color="{Binding GradientEnd}" Offset="1.0"/>
+                                            </LinearGradientBrush>
+                                        </Border.Background>
+                                    </Border>
+
+                                    <!-- Content -->
+                                    <Grid Padding="20" ColumnDefinitions="Auto,*,Auto">
+                                        <!-- Icon -->
+                                        <Border Grid.Column="0"
+                                                WidthRequest="56"
+                                                HeightRequest="56"
+                                                Padding="0"
+                                                BackgroundColor="#30FFFFFF"
+                                                StrokeThickness="0"
+                                                VerticalOptions="Center">
+                                            <Border.StrokeShape>
+                                                <RoundRectangle CornerRadius="16"/>
+                                            </Border.StrokeShape>
+                                            <Label Text="{Binding Icon}"
+                                                   FontSize="28"
+                                                   HorizontalOptions="Center"
+                                                   VerticalOptions="Center"/>
+                                        </Border>
+
+                                        <!-- Info -->
+                                        <VerticalStackLayout Grid.Column="1"
+                                                           Spacing="4"
+                                                           VerticalOptions="Center"
+                                                           Margin="16,0,0,0">
+                                            <Label Text="{Binding NameRu}"
+                                                   FontSize="18"
+                                                   FontAttributes="Bold"
+                                                   TextColor="White"/>
+                                            <Label TextColor="#FFFFFFCC" FontSize="13">
+                                                <Label.FormattedText>
+                                                    <FormattedString>
+                                                        <Span Text="{Binding Questions.Count}"/>
+                                                        <Span Text=" вопросов • "/>
+                                                        <Span Text="{Binding TimeMinutes}"/>
+                                                        <Span Text=" мин"/>
+                                                    </FormattedString>
+                                                </Label.FormattedText>
+                                            </Label>
+                                        </VerticalStackLayout>
+
+                                        <!-- Arrow -->
+                                        <Label Grid.Column="2"
+                                               Text="›"
+                                               FontSize="28"
+                                               TextColor="#FFFFFFAA"
+                                               VerticalOptions="Center"/>
+                                    </Grid>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <!-- Footer -->
+                <Label Text="Разработчик: Hamroqulov Samirbek"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light={StaticResource TextMutLight}, Dark={StaticResource TextMutDark}}"
+                       HorizontalOptions="Center"
+                       Margin="0,8,0,24"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Loading Overlay -->
+        <Grid IsVisible="{Binding IsLoading}"
+              BackgroundColor="#E60F0F1A">
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="16">
+                <ActivityIndicator IsRunning="True" Color="{StaticResource Primary}" WidthRequest="48" HeightRequest="48"/>
+                <Label Text="Загрузка..." TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}" FontSize="15" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Grid>
+
+        <!-- Ad Banner (bottom, non-intrusive) -->
+        <controls:AdBannerView HeightRequest="100" 
+                               VerticalOptions="End"
+                               HorizontalOptions="Fill"
+                               BackgroundColor="Transparent"/>
+    </Grid>
+
+</ContentPage>
+

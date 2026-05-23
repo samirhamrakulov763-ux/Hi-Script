@@ -1,207 +1,127 @@
-# 🎮 Programming Learning Hub
+# 📚 Hi-Script — QuizApp (Quiz TATU)
 
-**5 мини-игр для изучения программирования на C++/CLI с Windows Forms**
-
-Dark Mode дизайн (#2D2D30 фон, #F1F1F1 текст, #007ACC акцент) • GDI+ графика • Управляемый C++
-
----
-
-## 📋 Содержание
-
-- [Мини-игры](#-мини-игры)
-- [Скриншоты](#-архитектура)
-- [Требования](#-требования)
-- [Сборка в Visual Studio](#-сборка-в-visual-studio)
-- [Структура проекта](#-структура-проекта)
+**Учебное приложение для подготовки к экзаменам**  
+.NET MAUI 10 · Android · MVVM · Light/Dark theme
 
 ---
 
-## 🎯 Мини-игры
+## 🎯 Что внутри
 
-### 1. 🤖 Robot Interpreter (Логика и Парсинг)
-Программируйте робота на сетке 10×10 текстовыми командами:
-- `FORWARD` — движение вперёд
-- `LEFT` / `RIGHT` — поворот
-- `LOOP n { ... }` — цикл с вложенными командами
+6 предметов с тестами и режимом изучения. Для **«Структуры данных»** — отдельные режимы **Теория / Практика / Всё вместе** и встроенный PDF-учебник.
 
-**Особенности:** Рекурсивный парсер команд, пошаговая анимация по таймеру, визуальный след робота.
+| Предмет | Вопросов | Режимы |
+|---|---:|---|
+| Английский язык | 120 | Practice |
+| Физика 2 | 286 | Practice |
+| Философия | 344 | Practice |
+| Религиоведение | 216 | Practice |
+| Исчисление (Calculus) | — | PDF only |
+| **Структуры данных** | **384** | **Theory (105) + Practice (279)** |
 
-### 2. 🧬 Genetic Dots (Алгоритмы и ИИ)
-50 точек эволюционируют, обходя препятствия к цели:
-- Геном из 200 векторов ускорения
-- Отбор методом рулетки
-- Скрещивание (crossover) двух лучших
-- Мутация (2%)
+База данных для «Структур данных» построена из двух источников:
+- `1 Структура тесты 2023 Казаx (2) (3).docx` — теоретические вопросы и ответы
+- `Структуры_данных_и_алгоритмы.pdf` — учебник, доступен прямо в приложении
 
-**Особенности:** Двойная буферизация, визуализация ~60 FPS, счётчик поколений.
-
-### 3. 💻 Binary Master (Битовые операции)
-Переводите случайные числа (0–255) в двоичную систему на скорость:
-- 8 интерактивных переключателей битов
-- Таймер обратного отсчёта (ProgressBar)
-- Система очков (быстрее = больше)
-
-### 4. 🧊 Conway's Game of Life (Массивы и Оптимизация)
-Клеточный автомат на сетке 50×50:
-- Классические правила Конвея
-- Кликните по ячейкам для «оживления»
-- Кнопки Start/Stop/Clear/Random
-- Ползунок скорости (20–400 мс)
-
-### 5. ⚔️ Terminal RPG (Структуры данных)
-Текстовая RPG с имитацией терминала:
-- Система комнат (7 локаций), враги, предметы
-- Инвентарь, экипировка, зелья
-- Боевая система с XP и уровнями
-- Команды: `go`, `look`, `take`, `use`, `equip`, `attack`
+Все MCQ-вопросы проверены алгоритмически (BST-операции, обходы графов, насыщенность, степени вершин). Расхождения с исходным голосованием студентов исправлены по математически корректным ответам.
 
 ---
 
-## 🏗 Архитектура
+## 🧭 Навигация
 
 ```
-┌──────────────────────────────────┐
-│         MainForm (навигация)     │
-├──────────────────────────────────┤
-│  ┌─────────┐  ┌──────────────┐  │
-│  │ Logic.h │  │   Form.h     │  │
-│  │ (логика)│──│ (интерфейс)  │  │
-│  └─────────┘  └──────────────┘  │
-│       × 5 модулей                │
-└──────────────────────────────────┘
+SubjectsPage  →  ContentTypeSelectionPage  →  ModeSelectionPage  →  QuizPage  →  ResultsPage
+   (cards)        (Theory / Practice /         (Обучение /          (вопросы)     (итог)
+                   Both + PDF link)              Экзамен)
 ```
 
-Каждый модуль разделён на:
-- **Logic.h** — чистая логика (классы, алгоритмы)
-- **Form.h** — интерфейс и обработчики событий
+Предметы без `hasContentTypes` сразу идут на ModeSelectionPage. Calculus с PDF-only и нулевым набором вопросов открывает PDF напрямую.
 
 ---
 
-## 📦 Требования
+## ✨ Режимы
 
-| Компонент | Версия |
-|-----------|--------|
-| Visual Studio | 2022 (v17+) |
-| Рабочая нагрузка | «Разработка классических приложений на C++» |
-| Компонент | «Поддержка C++/CLI» |
-| .NET Framework | 4.8 |
-| Windows SDK | 10.0+ |
-| Platform Toolset | v143 |
+- **Обучение** — мгновенная проверка после каждого ответа, без таймера-стресса
+- **Экзамен** — таймер на всё, результат в конце, можно менять ответы
+
+Для DSA дополнительно:
+- **Теория** — определения, термины, операторы, ключевые слова
+- **Практика** — деревья, графы, матрицы, рекурсия, код
+- **Всё вместе** — теория + практика вперемешку
 
 ---
 
-## 🔨 Сборка в Visual Studio
+## 🛠 Стек
 
-### Способ 1: Открытие готового решения
-
-1. **Клонируйте репозиторий:**
-   ```bash
-   git clone https://github.com/samirhamrakulov763-ux/Hi-Script.git
-   ```
-
-2. **Откройте** файл `ProgrammingLearningHub.sln` в Visual Studio 2022.
-
-3. **Убедитесь**, что установлены необходимые компоненты:
-   - Откройте **Tools → Get Tools and Features...**
-   - Установите рабочую нагрузку **«Desktop development with C++»**
-   - В разделе **Individual components** найдите и установите **«C++/CLI support for v143 build tools»**
-
-4. **Выберите конфигурацию:** `Release | x64` (или `Debug | x64`).
-
-5. **Соберите проект:** `Ctrl+Shift+B` или **Build → Build Solution**.
-
-6. **Запустите:** `F5` или **Debug → Start Debugging**.
-
-### Способ 2: Создание нового проекта вручную
-
-Если вы хотите создать проект с нуля:
-
-1. **File → New → Project** → выберите **CLR Empty Project (.NET Framework)**.
-
-2. Задайте имя `ProgrammingLearningHub`, нажмите **Create**.
-
-3. **Настройка проекта:**
-   - Правый клик по проекту → **Properties**
-   - **Linker → System → SubSystem:** `Windows (/SUBSYSTEM:WINDOWS)`
-   - **Linker → Advanced → Entry Point:** `main`
-   - **C/C++ → General → Common Language Runtime Support:** `/clr`
-
-4. **Добавьте ссылки .NET:**
-   - Правый клик по проекту → **Add → Reference**
-   - Отметьте: `System`, `System.Drawing`, `System.Windows.Forms`
-
-5. **Добавьте файлы:**
-   - Правый клик по проекту → **Add → Existing Item...**
-   - Добавьте все файлы из папки `src/`
-
-6. **Соберите и запустите** (`Ctrl+Shift+B`, затем `F5`).
-
-### Способ 3: Сборка из командной строки
-
-```bash
-# Откройте Developer Command Prompt for VS 2022
-# Перейдите в папку проекта
-cd path\to\Hi-Script
-
-# Сборка
-msbuild ProgrammingLearningHub.vcxproj /p:Configuration=Release /p:Platform=x64
-
-# Запуск
-.\x64\Release\ProgrammingLearningHub.exe
-```
+- **.NET MAUI 10** (`net10.0-android`)
+- **CommunityToolkit.Mvvm 8.3.2** — `[ObservableProperty]`, `[RelayCommand]`, `[QueryProperty]`
+- **CommunityToolkit.Maui 12.3.0** — расширения UI
+- **System.Text.Json** — десериализация `questions.json`
 
 ---
 
 ## 📁 Структура проекта
 
 ```
-Hi-Script/
-├── ProgrammingLearningHub.sln      # Файл решения Visual Studio
-├── ProgrammingLearningHub.vcxproj  # Файл проекта
-├── README.md                        # Этот файл
-│
-└── src/
-    ├── Main.cpp                     # Точка входа [STAThread]
-    ├── MainForm.h                   # Главное окно с навигацией
-    ├── Theme.h                      # Константы тёмной темы
-    │
-    ├── RobotInterpreter/
-    │   ├── RobotLogic.h             # Robot, Command, CommandParser
-    │   └── RobotForm.h              # UI робота с редактором и сеткой
-    │
-    ├── GeneticDots/
-    │   ├── GeneticLogic.h           # Dot, Population, Obstacle
-    │   └── GeneticForm.h            # UI симуляции генетического алгоритма
-    │
-    ├── BinaryMaster/
-    │   ├── BinaryLogic.h            # BinaryGame (генерация, проверка)
-    │   └── BinaryForm.h             # UI с переключателями битов
-    │
-    ├── ConwaysLife/
-    │   ├── LifeLogic.h              # LifeEngine (правила, подсчёт)
-    │   └── LifeForm.h               # UI с интерактивной сеткой
-    │
-    └── TerminalRPG/
-        ├── RPGLogic.h               # Character, Item, Room, RPGEngine
-        └── RPGForm.h                # Терминальный UI
+QuizApp/
+├── Models/
+│   ├── Answer.cs                     # ObservableObject + IsSelected/ShowAsCorrect/ShowAsWrong
+│   ├── ContentType.cs                # Theory / Practice / Both
+│   ├── Question.cs                   # + Category ("theory"|"practice")
+│   ├── QuizDatabase.cs
+│   ├── Subject.cs                    # + HasContentTypes, PdfFile
+│   ├── TestMode.cs                   # InstantFeedback / ExamMode
+│   ├── TestResult.cs
+│   └── UserAnswer.cs
+├── Services/
+│   └── QuizService.cs                # LoadDatabaseAsync, GetRandomQuestions(ContentType?), GetCategoryCounts
+├── ViewModels/
+│   ├── SubjectsViewModel.cs          # маршрутизация по HasContentTypes + PDF
+│   ├── ContentTypeSelectionViewModel.cs
+│   ├── ModeSelectionViewModel.cs     # принимает ContentType
+│   ├── QuizViewModel.cs              # фильтрация по ContentType
+│   └── ResultsViewModel.cs
+├── Views/
+│   ├── SubjectsPage.xaml
+│   ├── ContentTypeSelectionPage.xaml # NEW
+│   ├── ModeSelectionPage.xaml
+│   ├── QuizPage.xaml
+│   └── ResultsPage.xaml
+├── Resources/Raw/
+│   ├── questions.json                # 384 DSA + 120+286+344+216 в других предметах
+│   ├── calculus/Calculus.pdf
+│   └── dsa/Структуры_данных_и_алгоритмы.pdf
+├── AppShell.xaml(.cs)                # routes: content-selection, mode-selection, quiz, results
+└── MauiProgram.cs
 ```
 
 ---
 
-## 🎨 Дизайн
+## 🚀 Сборка
 
-Приложение использует единую тёмную тему, определённую в `Theme.h`:
+```bash
+# .NET 10 SDK + Android workload
+dotnet workload restore
+dotnet build -c Debug -p:AndroidSdkDirectory=$ANDROID_HOME -p:JavaSdkDirectory=$JAVA_HOME
+```
 
-| Элемент | Цвет | HEX |
-|---------|-------|-----|
-| Фон | ![#2D2D30](https://via.placeholder.com/15/2D2D30/2D2D30.png) | `#2D2D30` |
-| Панели | ![#252526](https://via.placeholder.com/15/252526/252526.png) | `#252526` |
-| Текст | ![#F1F1F1](https://via.placeholder.com/15/F1F1F1/F1F1F1.png) | `#F1F1F1` |
-| Акцент | ![#007ACC](https://via.placeholder.com/15/007ACC/007ACC.png) | `#007ACC` |
-| Границы | ![#3F3F46](https://via.placeholder.com/15/3F3F46/3F3F46.png) | `#3F3F46` |
+Требования: JDK 21, Android SDK platform 36, build-tools 35+.
 
 ---
 
-## 📝 Лицензия
+## 🧪 Качество базы данных
 
-Этот проект создан в учебных целях.
+При построении базы для «Структур данных»:
+
+- 277 MCQ распарсены из `Структура данных.txt` (после фикса парсера на встроенные заголовки)
+- 9 спорных вопросов (50/50, 33/66 голоса) разрешены вручную по канонической математике
+- 8 математически неверных «100%-проголосованных» ответов исправлены (BST-листья, степени вершин, рёбра, насыщенность графа)
+- 1 невозможный DFS-ответ исправлен (ребро 5↔7 отсутствует в матрице)
+- 105 теоретических вопросов сгенерированы из docx с дистракторами из той же категории ответов
+
+Итого: **384 вопроса**, каждый с ровно одним правильным ответом.
+
+---
+
+## 👤 Разработчик
+
+**Hamroqulov Samirbek** (Samirbek)

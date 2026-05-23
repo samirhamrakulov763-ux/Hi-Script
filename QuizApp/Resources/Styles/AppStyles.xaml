@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<?xaml-comp compile="true" ?>
+<ResourceDictionary 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <x:Double x:Key="sizeNone">0</x:Double>
+    <x:Double x:Key="size100">10</x:Double>
+    <x:Double x:Key="size120">12</x:Double>
+    <x:Double x:Key="size160">16</x:Double>
+    <x:Double x:Key="size200">20</x:Double>
+    <x:Double x:Key="size240">24</x:Double>
+
+    <OnIdiom x:Key="LayoutPadding"
+             x:TypeArguments="Thickness"
+             Default="15">
+        <OnIdiom.Desktop>30</OnIdiom.Desktop>
+    </OnIdiom>
+
+    <OnIdiom x:Key="LayoutSpacing"
+             x:TypeArguments="x:Double"
+             Default="5">
+        <OnIdiom.Desktop>15</OnIdiom.Desktop>
+    </OnIdiom>
+
+    <Style x:Key="CardStyle" TargetType="Border">
+        <Setter Property="StrokeShape" Value="RoundRectangle 20"/>
+        <Setter Property="Background" Value="{AppThemeBinding Light={StaticResource SurfaceBgLight}, Dark={StaticResource SurfaceBgDark}}"/>
+        <Setter Property="StrokeThickness" Value="0"/>
+        <Setter Property="Padding" Value="{OnIdiom 15, Desktop=20}"/>
+    </Style>
+
+</ResourceDictionary>
