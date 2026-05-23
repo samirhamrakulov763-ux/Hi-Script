@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:QuizApp.ViewModels"
+             xmlns:models="clr-namespace:QuizApp.Models"
+             xmlns:conv="clr-namespace:QuizApp.Converters"
+             x:Class="QuizApp.Views.QuizPage"
+             x:DataType="vm:QuizViewModel"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{AppThemeBinding Light={StaticResource AppBackgroundLight}, Dark={StaticResource AppBackgroundDark}}">
+
+    <ContentPage.Resources>
+        <conv:AnswerBackgroundConverter x:Key="AnswerBgConverter"/>
+        <conv:AnswerBorderColorConverter x:Key="AnswerBorderConverter"/>
+        <conv:AnswerIndicatorConverter x:Key="AnswerIndicatorConverter"/>
+        <conv:AnswerIndicatorColorConverter x:Key="AnswerIndicatorColorConverter"/>
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- Header -->
+        <Grid Grid.Row="0" Padding="20,48,20,12" ColumnDefinitions="Auto,*,Auto"
+              BackgroundColor="{AppThemeBinding Light={StaticResource AppBackgroundLight}, Dark={StaticResource AppBackgroundDark}}">
+            
+            <!-- Back Button -->
+            <Border Grid.Column="0"
+                    WidthRequest="40"
+                    HeightRequest="40"
+                    Padding="0"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLightLight}, Dark={StaticResource SurfaceBgLightDark}}"
+                    StrokeThickness="0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding ExitQuizCommand}"/>
+                </Border.GestureRecognizers>
+                <Label Text="✕"
+                       FontSize="18"
+                       TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"/>
+            </Border>
+
+            <!-- Progress Info -->
+            <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center" Margin="16,0">
+                <Label Text="{Binding Subject.NameRu}"
+                       FontSize="14"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"
+                       HorizontalOptions="Center"
+                       LineBreakMode="TailTruncation"/>
+                <Grid Margin="0,2,0,0">
+                    <ProgressBar Progress="{Binding Progress}"
+                                 ProgressColor="{StaticResource Primary}"
+                                 HeightRequest="4"
+                                 VerticalOptions="Center"/>
+                </Grid>
+                <Label Text="{Binding ProgressText}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light={StaticResource TextMutLight}, Dark={StaticResource TextMutDark}}"
+                       HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+
+            <!-- Timer -->
+            <Border Grid.Column="2"
+                    Padding="10,6"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLightLight}, Dark={StaticResource SurfaceBgLightDark}}"
+                    StrokeThickness="0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <HorizontalStackLayout Spacing="4">
+                    <Label Text="⏱" FontSize="12" VerticalOptions="Center"/>
+                    <Label Text="{Binding TimeRemaining}"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"
+                           VerticalOptions="Center"/>
+                </HorizontalStackLayout>
+            </Border>
+        </Grid>
+
+        <!-- Question + Answers -->
+        <ScrollView Grid.Row="1" Padding="0">
+            <VerticalStackLayout Padding="20,16,20,20" Spacing="20">
+
+                <!-- Question Text -->
+                <Border Padding="20"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLight}, Dark={StaticResource SurfaceBgDark}}"
+                        StrokeThickness="0">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="16"/>
+                    </Border.StrokeShape>
+                    <VerticalStackLayout Spacing="12">
+                        <!-- Optional Image -->
+                        <Image Source="{Binding CurrentQuestion.ImageFile, Converter={StaticResource ImageFileConverter}}"
+                               IsVisible="{Binding CurrentQuestion.ImageFile, Converter={StaticResource StringToBoolConverter}}"
+                               HeightRequest="350"
+                               Aspect="AspectFit"
+                               BackgroundColor="White"
+                               Margin="0,0,0,8"/>
+                        
+                        <Label Text="{Binding CurrentQuestion.Text}"
+                               FontSize="18"
+                               LineHeight="1.4"
+                               TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Answer Options -->
+                <VerticalStackLayout BindableLayout.ItemsSource="{Binding CurrentQuestion.Answers}"
+                                     Spacing="10">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="models:Answer">
+                            <Border Padding="16"
+                                    StrokeThickness="1.5"
+                                    MinimumHeightRequest="52">
+                                <Border.StrokeShape>
+                                    <RoundRectangle CornerRadius="14"/>
+                                </Border.StrokeShape>
+                                <Border.BackgroundColor>
+                                    <MultiBinding Converter="{StaticResource AnswerBgConverter}">
+                                        <Binding Path="IsSelected"/>
+                                        <Binding Path="ShowAsCorrect"/>
+                                        <Binding Path="ShowAsWrong"/>
+                                    </MultiBinding>
+                                </Border.BackgroundColor>
+                                <Border.Stroke>
+                                    <MultiBinding Converter="{StaticResource AnswerBorderConverter}">
+                                        <Binding Path="IsSelected"/>
+                                        <Binding Path="ShowAsCorrect"/>
+                                        <Binding Path="ShowAsWrong"/>
+                                    </MultiBinding>
+                                </Border.Stroke>
+                                <Border.GestureRecognizers>
+                                    <TapGestureRecognizer 
+                                        Command="{Binding Path=BindingContext.SelectAnswerCommand, Source={RelativeSource AncestorType={x:Type ContentPage}}}" 
+                                        CommandParameter="{Binding .}"/>
+                                </Border.GestureRecognizers>
+
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
+                                    <!-- Indicator -->
+                                    <Border Grid.Column="0"
+                                            WidthRequest="28"
+                                            HeightRequest="28"
+                                            Padding="0"
+                                            StrokeThickness="2"
+                                            BackgroundColor="Transparent"
+                                            VerticalOptions="Center">
+                                        <Border.StrokeShape>
+                                            <Ellipse/>
+                                        </Border.StrokeShape>
+                                        <Border.Stroke>
+                                            <MultiBinding Converter="{StaticResource AnswerIndicatorColorConverter}">
+                                                <Binding Path="IsSelected"/>
+                                                <Binding Path="ShowAsCorrect"/>
+                                                <Binding Path="ShowAsWrong"/>
+                                            </MultiBinding>
+                                        </Border.Stroke>
+                                        <Label VerticalOptions="Center"
+                                               HorizontalOptions="Center"
+                                               FontSize="14"
+                                               FontAttributes="Bold">
+                                            <Label.Text>
+                                                <MultiBinding Converter="{StaticResource AnswerIndicatorConverter}">
+                                                    <Binding Path="IsSelected"/>
+                                                    <Binding Path="ShowAsCorrect"/>
+                                                    <Binding Path="ShowAsWrong"/>
+                                                </MultiBinding>
+                                            </Label.Text>
+                                            <Label.TextColor>
+                                                <MultiBinding Converter="{StaticResource AnswerIndicatorColorConverter}">
+                                                    <Binding Path="IsSelected"/>
+                                                    <Binding Path="ShowAsCorrect"/>
+                                                    <Binding Path="ShowAsWrong"/>
+                                                </MultiBinding>
+                                            </Label.TextColor>
+                                        </Label>
+                                    </Border>
+
+                                    <!-- Answer Text -->
+                                    <Label Grid.Column="1"
+                                           Text="{Binding Text}"
+                                           FontSize="15"
+                                           TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"
+                                           VerticalOptions="Center"
+                                           LineBreakMode="WordWrap"/>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Bottom Navigation -->
+        <Grid Grid.Row="2" 
+              Padding="20,12,20,32" 
+              ColumnDefinitions="*,*" 
+              ColumnSpacing="12"
+              BackgroundColor="{AppThemeBinding Light={StaticResource AppBackgroundLight}, Dark={StaticResource AppBackgroundDark}}">
+            <Button Grid.Column="0"
+                    Text="← Назад"
+                    Style="{StaticResource SecondaryButton}"
+                    Command="{Binding PreviousQuestionCommand}"
+                    IsEnabled="{Binding CurrentQuestionIndex, Converter={StaticResource IsGreaterThanZeroConverter}}"/>
+
+            <Button Grid.Column="1"
+                    Text="Далее →"
+                    Command="{Binding NextQuestionCommand}"/>
+        </Grid>
+
+    </Grid>
+
+</ContentPage>
+

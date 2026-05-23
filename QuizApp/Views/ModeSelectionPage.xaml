@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:QuizApp.ViewModels"
+             x:Class="QuizApp.Views.ModeSelectionPage"
+             x:DataType="vm:ModeSelectionViewModel"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{AppThemeBinding Light={StaticResource AppBackgroundLight}, Dark={StaticResource AppBackgroundDark}}">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- Header -->
+        <Grid Grid.Row="0" Padding="20,48,20,16" ColumnDefinitions="Auto,*">
+            <Border Grid.Column="0"
+                    WidthRequest="40"
+                    HeightRequest="40"
+                    Padding="0"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLightLight}, Dark={StaticResource SurfaceBgLightDark}}"
+                    StrokeThickness="0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="12"/>
+                </Border.StrokeShape>
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding BackCommand}"/>
+                </Border.GestureRecognizers>
+                <Label Text="←"
+                       FontSize="20"
+                       TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"/>
+            </Border>
+
+            <Label Grid.Column="1"
+                   Text="{Binding Subject.NameRu}"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"
+                   VerticalOptions="Center"
+                   Margin="14,0,0,0"/>
+        </Grid>
+
+        <!-- Content -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="20" Spacing="24">
+
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Выберите режим"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"/>
+                    <Label Text="Как вы хотите пройти тест?"
+                           FontSize="14"
+                           TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}"/>
+                </VerticalStackLayout>
+
+                <!-- Mode 1: Training -->
+                <Border Padding="0" BackgroundColor="Transparent" StrokeThickness="0">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="20"/>
+                    </Border.StrokeShape>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding SelectModeCommand}" CommandParameter="1"/>
+                    </Border.GestureRecognizers>
+
+                    <Grid>
+                        <Border StrokeThickness="0">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="20"/>
+                            </Border.StrokeShape>
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                    <GradientStop Color="#5B3FD4" Offset="0.0"/>
+                                    <GradientStop Color="#7C5CFC" Offset="1.0"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                        </Border>
+
+                        <VerticalStackLayout Padding="24" Spacing="16">
+                            <HorizontalStackLayout Spacing="14">
+                                <Border WidthRequest="48" HeightRequest="48"
+                                        Padding="0"
+                                        BackgroundColor="#40FFFFFF"
+                                        StrokeThickness="0">
+                                    <Border.StrokeShape>
+                                        <RoundRectangle CornerRadius="14"/>
+                                    </Border.StrokeShape>
+                                    <Label Text="⚡"
+                                           FontSize="24"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center"/>
+                                </Border>
+
+                                <VerticalStackLayout Spacing="2" VerticalOptions="Center">
+                                    <Label Text="Обучение"
+                                           FontSize="20"
+                                           FontAttributes="Bold"
+                                           TextColor="White"/>
+                                    <Label Text="Мгновенная проверка"
+                                           FontSize="13"
+                                           TextColor="#CCFFFFFF"/>
+                                </VerticalStackLayout>
+                            </HorizontalStackLayout>
+
+                            <BoxView HeightRequest="1" Color="#30FFFFFF"/>
+
+                            <VerticalStackLayout Spacing="8">
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="✓" TextColor="#DDFFFFFF" FontSize="14" FontAttributes="Bold"/>
+                                    <Label Text="Ответ проверяется сразу" TextColor="#EEFFFFFF" FontSize="14"/>
+                                </HorizontalStackLayout>
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="✓" TextColor="#DDFFFFFF" FontSize="14" FontAttributes="Bold"/>
+                                    <Label Text="Видно правильный вариант" TextColor="#EEFFFFFF" FontSize="14"/>
+                                </HorizontalStackLayout>
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="✓" TextColor="#DDFFFFFF" FontSize="14" FontAttributes="Bold"/>
+                                    <Label Text="Без стресса" TextColor="#EEFFFFFF" FontSize="14"/>
+                                </HorizontalStackLayout>
+                            </VerticalStackLayout>
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
+
+                <!-- Mode 2: Exam -->
+                <Border Padding="0" BackgroundColor="Transparent" StrokeThickness="0">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="20"/>
+                    </Border.StrokeShape>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding SelectModeCommand}" CommandParameter="2"/>
+                    </Border.GestureRecognizers>
+
+                    <Grid>
+                        <Border StrokeThickness="0">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="20"/>
+                            </Border.StrokeShape>
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                    <GradientStop Color="#D4365F" Offset="0.0"/>
+                                    <GradientStop Color="#FF6B9D" Offset="1.0"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                        </Border>
+
+                        <VerticalStackLayout Padding="24" Spacing="16">
+                            <HorizontalStackLayout Spacing="14">
+                                <Border WidthRequest="48" HeightRequest="48"
+                                        Padding="0"
+                                        BackgroundColor="#40FFFFFF"
+                                        StrokeThickness="0">
+                                    <Border.StrokeShape>
+                                        <RoundRectangle CornerRadius="14"/>
+                                    </Border.StrokeShape>
+                                    <Label Text="🏆"
+                                           FontSize="24"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center"/>
+                                </Border>
+
+                                <VerticalStackLayout Spacing="2" VerticalOptions="Center">
+                                    <Label Text="Экзамен"
+                                           FontSize="20"
+                                           FontAttributes="Bold"
+                                           TextColor="White"/>
+                                    <Label Text="Как настоящий тест"
+                                           FontSize="13"
+                                           TextColor="#CCFFFFFF"/>
+                                </VerticalStackLayout>
+                            </HorizontalStackLayout>
+
+                            <BoxView HeightRequest="1" Color="#30FFFFFF"/>
+
+                            <VerticalStackLayout Spacing="8">
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="✓" TextColor="#DDFFFFFF" FontSize="14" FontAttributes="Bold"/>
+                                    <Label Text="Результат в конце" TextColor="#EEFFFFFF" FontSize="14"/>
+                                </HorizontalStackLayout>
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="✓" TextColor="#DDFFFFFF" FontSize="14" FontAttributes="Bold"/>
+                                    <Label Text="Ограничение по времени" TextColor="#EEFFFFFF" FontSize="14"/>
+                                </HorizontalStackLayout>
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="✓" TextColor="#DDFFFFFF" FontSize="14" FontAttributes="Bold"/>
+                                    <Label Text="Можно менять ответы" TextColor="#EEFFFFFF" FontSize="14"/>
+                                </HorizontalStackLayout>
+                            </VerticalStackLayout>
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
+
+                <!-- Info -->
+                <Border Padding="14"
+                        BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLight}, Dark={StaticResource SurfaceBgDark}}"
+                        StrokeThickness="0"
+                        HorizontalOptions="Center">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <HorizontalStackLayout Spacing="8">
+                        <Label Text="📝" FontSize="14" VerticalOptions="Center"/>
+                        <Label FontSize="13" TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}" VerticalOptions="Center">
+                            <Label.FormattedText>
+                                <FormattedString>
+                                    <Span Text="Вопросов в тесте: "/>
+                                    <Span Text="{Binding Subject.QuestionsPerTest}" TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}" FontAttributes="Bold"/>
+                                </FormattedString>
+                            </Label.FormattedText>
+                        </Label>
+                    </HorizontalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>
+

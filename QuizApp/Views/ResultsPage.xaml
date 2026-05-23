@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:QuizApp.ViewModels"
+             xmlns:controls="clr-namespace:QuizApp.Controls"
+             x:Class="QuizApp.Views.ResultsPage"
+             x:DataType="vm:ResultsViewModel"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{AppThemeBinding Light={StaticResource AppBackgroundLight}, Dark={StaticResource AppBackgroundDark}}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="24">
+
+            <!-- Emoji + Title -->
+            <VerticalStackLayout Spacing="12" Margin="0,56,0,0" HorizontalOptions="Center">
+                <Label Text="{Binding ResultEmoji}"
+                       FontSize="72"
+                       HorizontalOptions="Center"/>
+
+                <Label Text="Результат"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}"
+                       HorizontalOptions="Center"/>
+
+                <Label Text="{Binding ResultMessage}"
+                       FontSize="14"
+                       TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}"
+                       HorizontalOptions="Center"
+                       HorizontalTextAlignment="Center"
+                       Margin="20,0"/>
+            </VerticalStackLayout>
+
+            <!-- Score Card -->
+            <Border Padding="28"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLight}, Dark={StaticResource SurfaceBgDark}}"
+                    StrokeThickness="0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="24"/>
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="24">
+                    <!-- Percentage -->
+                    <VerticalStackLayout Spacing="4" HorizontalOptions="Center">
+                        <Label Text="{Binding Result.Percentage, StringFormat='{0:F0}%'}"
+                               FontSize="64"
+                               FontAttributes="Bold"
+                               TextColor="{Binding ResultColor}"
+                               HorizontalOptions="Center"/>
+                        <Label Text="Ваш результат"
+                               FontSize="13"
+                               TextColor="{AppThemeBinding Light={StaticResource TextMutLight}, Dark={StaticResource TextMutDark}}"
+                               HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+
+                    <BoxView HeightRequest="1" Color="#20FFFFFF" Margin="10,0"/>
+
+                    <!-- Stats -->
+                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="10">
+                        <!-- Correct -->
+                        <VerticalStackLayout Grid.Column="0" Spacing="6" HorizontalOptions="Center">
+                            <Border WidthRequest="40" HeightRequest="40" 
+                                    Padding="0"
+                                    BackgroundColor="#204ADE80" StrokeThickness="0">
+                                <Border.StrokeShape><Ellipse/></Border.StrokeShape>
+                                <Label Text="✓" TextColor="{StaticResource Success}" FontSize="18" 
+                                       HorizontalOptions="Center" VerticalOptions="Center" FontAttributes="Bold"/>
+                            </Border>
+                            <Label Text="{Binding Result.CorrectAnswers}" FontSize="20" FontAttributes="Bold" HorizontalOptions="Center"/>
+                            <Label Text="Верно" FontSize="11" TextColor="{AppThemeBinding Light={StaticResource TextMutLight}, Dark={StaticResource TextMutDark}}" HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+
+                        <!-- Wrong -->
+                        <VerticalStackLayout Grid.Column="1" Spacing="6" HorizontalOptions="Center">
+                            <Border WidthRequest="40" HeightRequest="40" 
+                                    Padding="0"
+                                    BackgroundColor="#20FF6B6B" StrokeThickness="0">
+                                <Border.StrokeShape><Ellipse/></Border.StrokeShape>
+                                <Label Text="✕" TextColor="{StaticResource Error}" FontSize="18" 
+                                       HorizontalOptions="Center" VerticalOptions="Center" FontAttributes="Bold"/>
+                            </Border>
+                            <Label Text="{Binding Result.WrongAnswers}" FontSize="20" FontAttributes="Bold" HorizontalOptions="Center"/>
+                            <Label Text="Ошибки" FontSize="11" TextColor="{AppThemeBinding Light={StaticResource TextMutLight}, Dark={StaticResource TextMutDark}}" HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+
+                        <!-- Time -->
+                        <VerticalStackLayout Grid.Column="2" Spacing="6" HorizontalOptions="Center">
+                            <Border WidthRequest="40" HeightRequest="40" 
+                                    Padding="0"
+                                    BackgroundColor="#207C5CFC" StrokeThickness="0">
+                                <Border.StrokeShape><Ellipse/></Border.StrokeShape>
+                                <Label Text="⏱" FontSize="16" 
+                                       HorizontalOptions="Center" VerticalOptions="Center"/>
+                            </Border>
+                            <Label FontSize="20" FontAttributes="Bold" HorizontalOptions="Center">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="{Binding Result.TimeSpent.Minutes}"/>
+                                        <Span Text=":"/>
+                                        <Span Text="{Binding Result.TimeSpent.Seconds, StringFormat='{0:D2}'}"/>
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+                            <Label Text="Время" FontSize="11" TextColor="{AppThemeBinding Light={StaticResource TextMutLight}, Dark={StaticResource TextMutDark}}" HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Subject Badge -->
+            <Border Padding="12,10"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource SurfaceBgLightLight}, Dark={StaticResource SurfaceBgLightDark}}"
+                    StrokeThickness="0"
+                    HorizontalOptions="Center">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <Label FontSize="13" TextColor="{AppThemeBinding Light={StaticResource TextSecLight}, Dark={StaticResource TextSecDark}}">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text="Предмет: "/>
+                            <Span Text="{Binding Result.SubjectName}" TextColor="{AppThemeBinding Light={StaticResource TextPriLight}, Dark={StaticResource TextPriDark}}" FontAttributes="Bold"/>
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+            </Border>
+
+            <!-- Actions -->
+            <VerticalStackLayout Spacing="12" Margin="0,8,0,36">
+                <!-- Ad Banner -->
+                <controls:AdBannerView HeightRequest="100" 
+                                       HorizontalOptions="Fill"
+                                       BackgroundColor="Transparent"
+                                       Margin="0,0,0,8"/>
+
+                <Button Text="Попробовать снова"
+                        Command="{Binding RetakeTestCommand}"/>
+
+                <Button Text="К списку предметов"
+                        Style="{StaticResource SecondaryButton}"
+                        Command="{Binding BackToHomeCommand}"/>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+

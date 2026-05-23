@@ -1,0 +1,1135 @@
+====================================================================
+IT ENGLISH QUIZ — KNOWLEDGE BASE (120 Questions)
+Format: QUESTION | OPTIONS | CORRECT_ANSWER | EXPLANATION
+====================================================================
+
+--------------------------------------------------------------------
+Q1: Our products include office software such as ______ applications.
+A) service centers
+B) from time to time
+C) client
+D) spreadsheet and database
+CORRECT: D — spreadsheet and database
+EXPLANATION: Vocabulary — office software types include spreadsheet and database applications.
+--------------------------------------------------------------------
+
+Q2: Back up everything ______ safety.
+A) from
+B) at
+C) for
+D) out
+CORRECT: C — for
+EXPLANATION: "Back up ... for safety" — preposition 'for' expresses purpose.
+--------------------------------------------------------------------
+
+Q3: That's the palace _____ the King lives.
+A) who
+B) when
+C) then
+D) where
+CORRECT: D — where
+EXPLANATION: Relative pronoun 'where' is used for places.
+--------------------------------------------------------------------
+
+Q4: A printer that also has other functions such as scanning, copying and/or faxing ________.
+A) Fax
+B) Projector
+C) Laptop
+D) Multifunction printer
+CORRECT: D — Multifunction printer
+EXPLANATION: Device definition — a printer with scanning/copying/faxing = multifunction printer.
+--------------------------------------------------------------------
+
+Q5: La Bella Napoli is _________ than Pietro's.
+A) the near
+B) near
+C) nearest
+D) nearer
+CORRECT: D — nearer
+EXPLANATION: Comparative adjective — 'nearer' (near + er) used for comparison with 'than'.
+--------------------------------------------------------------------
+
+Q6: If we _____ a video conferencing system, our travel costs could go down a lot.
+A) got
+B) does not
+C) do not
+D) does
+CORRECT: A — got
+EXPLANATION: Second conditional — "If + past simple, ... would/could ..." → 'got' is correct.
+--------------------------------------------------------------------
+
+Q7: I have to write message to my family members. I …… even talk on phone.
+A) doesn't
+B) can't
+C) needn't to
+D) must
+CORRECT: D — must
+EXPLANATION: Modal verb 'must' expresses strong obligation/necessity.
+--------------------------------------------------------------------
+
+Q8: To switch computer off and on again.
+A) reboot
+B) connection error
+C) crash
+D) hang
+CORRECT: A — reboot
+EXPLANATION: Vocabulary — 'reboot' means to restart/switch off and on a computer.
+--------------------------------------------------------------------
+
+Q9: I often ________ youtube.com, because it ______ an interesting website.
+A) am visiting/is
+B) visit/is
+C) visits/isn't
+D) visit/are
+CORRECT: B — visit/is
+EXPLANATION: Present simple with 'often' → 'visit'; third person singular 'it is'.
+--------------------------------------------------------------------
+
+Q10: A __________ is around 1000 bytes.
+A) megabyte
+B) kilobyte
+C) gigabyte
+D) byte
+CORRECT: B — kilobyte
+EXPLANATION: IT knowledge — 1 kilobyte ≈ 1000 (1024) bytes.
+--------------------------------------------------------------------
+
+Q11: OCR stands for…
+A) Optimal Challenge Recognition
+B) Optical Character Recognition
+C) Optical Character Retrace
+D) Optimal Character Recognition
+CORRECT: B — Optical Character Recognition
+EXPLANATION: Abbreviation — OCR = Optical Character Recognition (technology for reading printed text).
+--------------------------------------------------------------------
+
+Q12: A device that shows a copy of the computer's screen on a large screen.
+A) A device people wear on their heads that includes a microphone
+B) Part of a laptop used instead of a mouse for moving the cursor
+C) A device that shows a copy of the computer's screen on a large screen
+D) A device has functions such as scanning, copying and/or faxing
+CORRECT: C — A device that shows a copy of the computer's screen on a large screen
+EXPLANATION: Definition of 'projector'.
+--------------------------------------------------------------------
+
+Q13: Websites run _________on dedicated servers ________ on shared servers.
+A) faster/than
+B) fast/then
+C) fastest/-
+D) more fast/then
+CORRECT: A — faster/than
+EXPLANATION: Comparative adverb 'faster' + 'than' for comparison.
+--------------------------------------------------------------------
+
+Q14: Choose the correct polite request:
+A) It would be great to know how to use instant messaging
+B) Not at all. I see two empty seats across the aisle
+C) Larry is trying to study
+D) Mike is walking down the hall of his office building
+CORRECT: A — It would be great to know how to use instant messaging
+EXPLANATION: Only option A is a polite request; others are statements.
+--------------------------------------------------------------------
+
+Q15: It ………fast but it doesn't……… look good.
+A) needs to/ has to
+B) has to be/has to be
+C) needs to be/ have to
+D) has to/need to be
+CORRECT: C — needs to be / have to
+EXPLANATION: "It needs to be fast" (passive meaning) + "doesn't have to look good" (no obligation).
+--------------------------------------------------------------------
+
+Q16: I am Tim, I ……. database then …… them and then maintain them.
+A) develops / designing
+B) look after /delete
+C) look/ develop
+D) design / develop
+CORRECT: D — design / develop
+EXPLANATION: Job description of a database professional: design databases, then develop them.
+--------------------------------------------------------------------
+
+Q17: cable-_________, plug-__________, insert-__________, press-___________.
+A) transmitter / agriculture/push/connect
+B) connector/connect/put into/push
+C) plug/ walls/connect/ push
+D) connector / keys/push/ cable
+CORRECT: B — connector / connect / put into / push
+EXPLANATION: Synonyms: cable=connector, plug=connect, insert=put into, press=push.
+--------------------------------------------------------------------
+
+Q18: Put the installation steps in the right order:
+1. First, put the installation DVD into the optical drive. Then reboot pressing F2. BIOS restarts.
+2. Before you start, back up everything
+3. This time the computer will boot from the DVD and installation will begin
+4. In the BIOS, set the first boot drive to the drive, then reboot again.
+A) 3,1,2,3
+B) 2,1,4,3
+C) 4,2,3,1
+D) 4,2,1,3
+CORRECT: B — 2,1,4,3
+EXPLANATION: Logical order: backup first (2), then insert DVD and reboot (1), configure BIOS (4), boot from DVD (3).
+--------------------------------------------------------------------
+
+Q19: Bob: I can't ______ the spreadsheet! I definitely ________ it in my main folder last night.
+Tony: I think you saved in _______ folder.
+A) fills, save, new
+B) find, looks, new
+C) saved, finds, another
+D) find, saved, another
+CORRECT: D — find, saved, another
+EXPLANATION: "Can't find" (present ability), "saved" (past simple), "another folder" (different folder).
+--------------------------------------------------------------------
+
+Q20: Often there are a very large number of free__________, who _________ as advertising for the_______.
+A) supporter/control/office
+B) software developers/manages/office
+C) managers/provided/company
+D) users /act/ company
+CORRECT: D — users / act / company
+EXPLANATION: Freemium model — free users act as advertising for the company.
+--------------------------------------------------------------------
+
+Q21: "A company or companies that sell things"
+A) client
+B) supplier
+C) international
+D) server
+CORRECT: B — supplier
+EXPLANATION: Vocabulary — a supplier is a company that sells/provides goods or services.
+--------------------------------------------------------------------
+
+Q22: Put the DVD in the driver _______ that the process can start.
+A) for
+B) so
+C) to
+D) because
+CORRECT: B — so
+EXPLANATION: Conjunction 'so (that)' expresses purpose/result.
+--------------------------------------------------------------------
+
+Q23: I'm sorry. I can't help you at the moment. I _____ dinner.
+A) cook
+B) am cooking
+C) will cooking
+D) cooked
+CORRECT: B — am cooking
+EXPLANATION: Present continuous — action happening right now at the moment of speaking.
+--------------------------------------------------------------------
+
+Q24: ________ installing the software, do a full backup.
+A) Before
+B) Since
+C) And
+D) Later
+CORRECT: A — Before
+EXPLANATION: Sequence — 'before' indicates doing something prior to another action.
+--------------------------------------------------------------------
+
+Q25: Choose the correct answer for 1,250.
+A) One thousand two hundred and fifty
+B) One hundred and five hundred
+C) One thousand two hundred and fifty-five
+D) One hundred and twenty-five
+CORRECT: A — One thousand two hundred and fifty
+EXPLANATION: Number reading — 1,250 = one thousand two hundred and fifty.
+--------------------------------------------------------------------
+
+Q26: What type of website is Facebook?
+A) blog
+B) social networking
+C) file sharing service
+D) microblogging system
+CORRECT: B — social networking
+EXPLANATION: Facebook is a social networking platform.
+--------------------------------------------------------------------
+
+Q27: "Ask someone questions formally in order to find information"
+A) interview
+B) analyze
+C) approve
+D) debug
+CORRECT: A — interview
+EXPLANATION: Vocabulary — to interview means to formally question someone.
+--------------------------------------------------------------------
+
+Q28: We _____ never eaten Mexican food.
+A) is
+B) have
+C) has
+D) does
+CORRECT: B — have
+EXPLANATION: Present perfect — subject 'we' takes 'have' (have + never + past participle).
+--------------------------------------------------------------------
+
+Q29: "A secret word that you type into a computer before you can use it"
+A) a secret word that you type into a computer before you can use it
+B) a group of connected computers
+C) people you work with
+D) keeping something safe
+CORRECT: A — a secret word that you type into a computer before you can use it
+EXPLANATION: Definition of 'password'.
+--------------------------------------------------------------------
+
+Q30: "Rules about how you can use software"
+A) Driving license
+B) Start again
+C) Rules about how you can use software
+D) Settings for a user
+CORRECT: C — Rules about how you can use software
+EXPLANATION: Definition of 'License terms'.
+--------------------------------------------------------------------
+
+Q31: "Each computer is linked to several others." Which network type?
+A) Each computer is connected to a central server.
+B) Each computer is connected to two others.
+C) Each computer is connected to a central cable.
+D) Each computer is linked to several others.
+CORRECT: D — Each computer is linked to several others
+EXPLANATION: This is the definition of a Mesh network system.
+--------------------------------------------------------------------
+
+Q32: "A device which people wear on their heads that includes a microphone"
+A) A device which people wear on their heads that includes a microphone
+B) A device has functions such as scanning, copying and/or faxing
+C) Part of a laptop used instead of a mouse for moving the cursor
+D) A screen that can detect when and where a finger touches it
+CORRECT: A — A device which people wear on their heads that includes a microphone
+EXPLANATION: Definition of 'headset'.
+--------------------------------------------------------------------
+
+Q33: The Premier server's processor is _______ of the three.
+A) powerful
+B) the more powerful
+C) more powerful
+D) the most powerful
+CORRECT: D — the most powerful
+EXPLANATION: Superlative — comparing three items, use 'the most powerful'.
+--------------------------------------------------------------------
+
+Q34: "Adding key words to a file to make it easier to find"
+A) Looking after money in an organization
+B) Adding key words to a file to make it easier to find
+C) A system for short written messages on the internet
+D) The place where to send goods
+CORRECT: B — Adding key words to a file to make it easier to find
+EXPLANATION: Definition of 'tagging'.
+--------------------------------------------------------------------
+
+Q35: "Information about problems or how good something is"
+A) an important stage in a project
+B) Information about problems or how good something is
+C) to think carefully in order to solve the problem
+D) to post a negative comment
+CORRECT: B — Information about problems or how good something is
+EXPLANATION: Definition of 'feedback'.
+--------------------------------------------------------------------
+
+Q36: I'm ………….. for our IT projects. I have to plan projects and ……… sure they are finished on time, and also that they …. cost too much money.
+A) responsible / making/ don't
+B) responsible / making / doing
+C) responsible / make / don't
+D) responsibility / made / doesn't
+CORRECT: C — responsible / make / don't
+EXPLANATION: "responsible for", "make sure", "don't cost" (negative with 'they').
+--------------------------------------------------------------------
+
+Q37: Formula 2(45+6)-78=24 — put steps in correct order:
+1. After that, you should subtract 78 from 102.
+2. Because according the formula the task in brackets should be solved firstly.
+3. Then multiply 51 by 2 and the result is 102.
+4. Finally, you get the result 24.
+5. Firstly, 45 plus 6.
+6. So, you get the result of 51.
+A) 6,4,5,3,2,1
+B) 5,2,6,3,1,4
+C) 1,4,5,2,3,6
+D) 4,1,2,6,3,5
+CORRECT: B — 5,2,6,3,1,4
+EXPLANATION: Logical math steps: start with 45+6 (5), explain brackets rule (2), get 51 (6), multiply by 2=102 (3), subtract 78 (1), final answer 24 (4).
+--------------------------------------------------------------------
+
+Q38: There is a problem with this browser. I usually _______ my ID and password and a new window _______.
+A) type in/opened
+B) type in/opens
+C) typing in/ opened
+D) typed in/ opening
+CORRECT: B — type in / opens
+EXPLANATION: Present simple for habitual actions — "I usually type in" and "a window opens".
+--------------------------------------------------------------------
+
+Q39: He ______installing Windows _______his friend _______ him.
+A) is/where/plug
+B) does/ which/ plugged
+C) was/ when/ called
+D) are/who/ask
+CORRECT: C — was / when / called
+EXPLANATION: Past continuous interrupted by past simple — "He was installing ... when his friend called." Classic past continuous + when + past simple structure.
+--------------------------------------------------------------------
+
+Q40: This is the _________ model most ___________ in consumer__________.
+A) tiering/more difficult /hardware
+B) pricing/different/peripherals
+C) computing/ easy/street
+D) pricing/ common/ software
+CORRECT: D — pricing / common / software
+EXPLANATION: "Tiered pricing model most common in consumer software" — IT business vocabulary.
+--------------------------------------------------------------------
+
+Q41: Our clients______major corporations, as well as many small and medium-sized companies.
+A) include
+B) is include
+C) includes
+D) are include
+CORRECT: A — include
+EXPLANATION: Subject 'clients' (plural) takes base verb 'include' — no auxiliary needed.
+--------------------------------------------------------------------
+
+Q42: Insert the plug ______ the socket.
+A) into
+B) with
+C) for
+D) from
+CORRECT: A — into
+EXPLANATION: Preposition 'into' is used for insertion/movement inside something.
+--------------------------------------------------------------------
+
+Q43: Turn the TV off. No one _____ it!
+A) watches
+B) watched
+C) watch
+D) is watching
+CORRECT: D — is watching
+EXPLANATION: Present continuous — action happening right now ("no one is watching it").
+--------------------------------------------------------------------
+
+Q44: Grand Theft Auto is the __________ video game.
+A) most exciting
+B) excited
+C) excite
+D) the exciting
+CORRECT: A — most exciting
+EXPLANATION: Superlative adjective — 'most exciting' (no article needed before 'most exciting' when it already has 'the' implied by context, but A is the only grammatically correct form).
+--------------------------------------------------------------------
+
+Q45: We are having _____ and _____visitors in the forum.
+A) more/most
+B) more/much
+C) more/more
+D) most/more
+CORRECT: C — more/more
+EXPLANATION: "More and more visitors" — fixed expression for increasing quantity.
+--------------------------------------------------------------------
+
+Q46: How much did you spend __________this car?
+A) to
+B) -
+C) at
+D) on
+CORRECT: D — on
+EXPLANATION: "Spend money on something" — fixed preposition 'on'.
+--------------------------------------------------------------------
+
+Q47: Pass the problem to a higher level technician with more training.
+A) escalate
+B) decrease
+C) escape
+D) depend
+CORRECT: A — escalate
+EXPLANATION: IT support vocabulary — 'escalate' means to pass an issue to a higher level technician.
+--------------------------------------------------------------------
+
+Q48: "People you work with"
+A) keeping something safe
+B) having only letters and numbers
+C) a group of connected computers
+D) people you work with
+CORRECT: D — people you work with
+EXPLANATION: Definition of 'colleagues'.
+--------------------------------------------------------------------
+
+Q49: Don't forget ________ the equipment and unplug the projector from the computer when you have finished.
+A) to turn on
+B) to find out
+C) to switch off
+D) to plug
+CORRECT: C — to switch off
+EXPLANATION: The sentence is about finishing use — you switch OFF equipment, not turn on.
+--------------------------------------------------------------------
+
+Q50: "Each computer is connected to a central cable." Which network type?
+A) Each computer is connected to a central server
+B) Each computer is linked to several others.
+C) Each computer is connected to two others.
+D) Each computer is connected to a central cable.
+CORRECT: D — Each computer is connected to a central cable
+EXPLANATION: Definition of 'Bus system' network topology.
+--------------------------------------------------------------------
+
+Q51: I____a friend while I_____the shopping.
+A) was meeting / do
+B) met / doing
+C) met / was doing
+D) meet / do
+CORRECT: C — met / was doing
+EXPLANATION: Past simple (met) for completed action + past continuous (was doing) for background action.
+NOTE: Answer B ("met / doing") is missing 'was', making it grammatically incomplete. C is the only fully correct answer.
+--------------------------------------------------------------------
+
+Q52: "The largest amount of data that can be moved"
+A) the largest amount of data that can be moved
+B) change; set again
+C) promise to fix any problems
+D) the time when the service is working
+CORRECT: A — the largest amount of data that can be moved
+EXPLANATION: Definition of 'bandwidth'.
+--------------------------------------------------------------------
+
+Q53: "The items that a customer wants to buy"
+A) The items that a customer wants to buy
+B) Computer programming instructions
+C) so that the computer restarts from the operating system
+D) To combine two or more things so that they work together
+CORRECT: A — The items that a customer wants to buy
+EXPLANATION: Definition of 'order' in a business/e-commerce context.
+--------------------------------------------------------------------
+
+Q54: "The second stage of testing software"
+A) the final version of software
+B) the first stage of testing software
+C) the second stage of testing software
+D) an important stage in a project
+CORRECT: C — the second stage of testing software
+EXPLANATION: Definition of 'beta testing' — alpha is first stage, beta is second stage.
+--------------------------------------------------------------------
+
+Q55: The hardware is divided into three categories: _________ (things that you plug into computers), internal components and _________.
+A) application software/ peripherals
+B) peripherals / storage
+C) application/software
+D) storage /CPU
+CORRECT: B — peripherals / storage
+EXPLANATION: Hardware categories: peripherals (external), internal components, storage.
+--------------------------------------------------------------------
+
+Q56: If the device …… a GPS, users can ….. their way to and from places more easily. (Zero conditional)
+A) have/ found
+B) has/ find
+C) has/found
+D) has/finds
+CORRECT: B — has / find
+EXPLANATION: Zero conditional — "If + present simple, present simple" → has/find.
+--------------------------------------------------------------------
+
+Q57: _______ you ______ my e-mail yet? No, I _______.
+A) Have/ received/ has
+B) Has/ received/ haven't
+C) Have/ received/ haven't
+D) Having/ received/ hasn't
+CORRECT: C — Have / received / haven't
+EXPLANATION: Present perfect question — "Have you received...?" — answer: "No, I haven't."
+--------------------------------------------------------------------
+
+Q58: The advantage is that the __________ company can _________bring out updates ______________.
+A) hardware/usual/never
+B) hardware/hard/often
+C) software/easily/frequently
+D) software/mostly/various
+CORRECT: C — software / easily / frequently
+EXPLANATION: Advantage of software companies — they can easily and frequently release updates.
+--------------------------------------------------------------------
+
+Q59: Who sets up new computers, installs software and generally keeps everything working?
+A) Support technician
+B) Project manager
+C) Software developer
+D) Database administrator
+CORRECT: A — Support technician
+EXPLANATION: Job role — support technician handles setup, installation, and maintenance.
+--------------------------------------------------------------------
+
+Q60: "Insert" — find word with same meaning.
+A) Put into
+B) Switch on
+C) Turn off
+D) Show off
+CORRECT: A — Put into
+EXPLANATION: Synonym — insert = put into.
+--------------------------------------------------------------------
+
+Q61: _____ Ben and Jane IT technicians 10 years ago?
+A) Are
+B) Was
+C) Is
+D) Were
+CORRECT: D — Were
+EXPLANATION: Past tense of 'be' — plural subject (Ben and Jane) → 'were'.
+--------------------------------------------------------------------
+
+Q62: The pizzas in La Bella Napoli are ___________ than the ones in Pietro's.
+A) the best
+B) more good
+C) good
+D) better
+CORRECT: D — better
+EXPLANATION: Comparative of 'good' is 'better' (irregular).
+--------------------------------------------------------------------
+
+Q63: What type of website is Dropbox?
+A) file sharing service
+B) microblogging system
+C) blog
+D) social networking
+CORRECT: A — file sharing service
+EXPLANATION: Dropbox is a cloud-based file sharing/storage service.
+--------------------------------------------------------------------
+
+Q64: …. Internet is down.
+A) the
+B) a
+C) an
+D) -
+CORRECT: A — the
+EXPLANATION: Definite article 'the' is used with 'the Internet' (unique entity).
+--------------------------------------------------------------------
+
+Q65: English is _____ all over the world.
+A) spoken
+B) speak
+C) speaking
+D) spoke
+CORRECT: A — spoken
+EXPLANATION: Passive voice — "English is spoken" (past participle).
+--------------------------------------------------------------------
+
+Q66: A___________ is the smallest unit of information in a computer that must be either 0 or 1.
+A) byte
+B) megabyte
+C) bit
+D) kilobyte
+CORRECT: C — bit
+EXPLANATION: IT knowledge — a bit is the smallest unit of data, either 0 or 1.
+--------------------------------------------------------------------
+
+Q67: "Keeping something safe"
+A) security
+B) software
+C) prevention
+D) solution
+CORRECT: A — security
+EXPLANATION: Definition of 'security'.
+--------------------------------------------------------------------
+
+Q68: _________ do you pay ________your mobile phone service monthly?
+A) How many/ on
+B) How much/ about
+C) How much/ for
+D) How many/ for
+CORRECT: C — How much / for
+EXPLANATION: 'How much' for uncountable money + 'pay for' (preposition).
+--------------------------------------------------------------------
+
+Q69: "Saving an old file in a special place"
+A) The place where to send goods
+B) An important message for many people, giving new information
+C) A way of viewing emails and comments
+D) Saving an old file in a special place
+CORRECT: D — Saving an old file in a special place
+EXPLANATION: Definition of 'archiving'.
+--------------------------------------------------------------------
+
+Q70: A: …………………produce any hardware? B: No, that's a very different field. All our ……… are software. But we do work closely with hardware ………….
+A) Do your company/products/manufacturer
+B) Has yours company/product/manufacturers
+C) Did your company/product/manufacturer
+D) Does your company/products/manufacturers
+CORRECT: D — Does your company / products / manufacturers
+EXPLANATION: Third person singular question — "Does your company...?"; plural: products; plural: manufacturers.
+--------------------------------------------------------------------
+
+Q71: "My manager told me not to make personal calls. I can't even make personal calls." Response:
+A) Ah, yes. Here it is.
+B) I guess, you are lucky!
+C) Oh dear! That's a pity!
+D) Great!
+CORRECT: C — Oh dear! That's a pity!
+EXPLANATION: Expressing sympathy for bad/unfortunate news.
+--------------------------------------------------------------------
+
+Q72: We've got (1) _____ users. At the moment there is a (2) _____ problem with our website, so we've got (3) _____ unhappy users.
+A) an/ little/ any
+B) much/ little/ any
+C) -/make/any
+D) many/little/some
+CORRECT: D — many / little / some
+EXPLANATION: Quantifiers — 'many users' (countable), 'a little problem' (small), 'some unhappy users'.
+--------------------------------------------------------------------
+
+Q73: A: _________ you _________ my e-mail yet? B: No, I ____ not _______ anything from you today.
+A) Have,received/have,received
+B) Has,received/have,received
+C) Have,received/has,received
+D) Has,receive/have not,received
+CORRECT: C — Have, received / has, received
+EXPLANATION: Question: "Have you received?" (you = plural); Answer: "I have not received" — but answer uses "has" with "I"... 
+NOTE: The test marks C as correct. In standard grammar, "I has not received" is incorrect (should be "have"), but this is the marked answer in the original test.
+--------------------------------------------------------------------
+
+Q74: How often_______ you _________ your software?
+A) do/update
+B) does/updating
+C) does/update
+D) has/update
+CORRECT: A — do / update
+EXPLANATION: "How often do you update?" — present simple question with 'you', auxiliary 'do'.
+--------------------------------------------------------------------
+
+Q75: Who is responsible for IT projects?
+A) Software developer
+B) Helpdesk supervisor
+C) Project manager
+D) IT technician
+CORRECT: C — Project manager
+EXPLANATION: Job roles — a project manager is responsible for planning and managing IT projects.
+--------------------------------------------------------------------
+
+Q76: GUI stands for _______
+A) Graphical unit interface
+B) Geological user internet
+C) Geographical user interface
+D) Graphical user interface
+CORRECT: D — Graphical user interface
+EXPLANATION: Abbreviation — GUI = Graphical User Interface.
+--------------------------------------------------------------------
+
+Q77: Each computer is connected to a central server. Which type of network?
+A) Ring
+B) Bus
+C) Star
+D) Mesh
+CORRECT: C — Star
+EXPLANATION: Network topology — Star network: all computers connect to a central server/hub.
+--------------------------------------------------------------------
+
+Q78: What does CAD stand for?
+A) Computer Assisted Design
+B) Computer Aided Design
+C) Computer Aided Distance
+D) Computer Assisted Learning
+CORRECT: B — Computer Aided Design
+EXPLANATION: Abbreviation — CAD = Computer Aided Design.
+--------------------------------------------------------------------
+
+Q79: MCU stands for…
+A) Multipoint Control Unit
+B) Multipoint Comment Unit
+C) Multipoint Cost Unit
+D) Multipoint Connect Unit
+CORRECT: A — Multipoint Control Unit
+EXPLANATION: Abbreviation — MCU = Multipoint Control Unit (used in video conferencing).
+--------------------------------------------------------------------
+
+Q80: What does FAQs mean?
+A) Frequently Answered Questions
+B) Full Answered Questions
+C) Fine Asked Questions
+D) Frequently Asked Questions
+CORRECT: D — Frequently Asked Questions
+EXPLANATION: Abbreviation — FAQ = Frequently Asked Questions.
+--------------------------------------------------------------------
+
+Q81: They___ gone to a rock concert.
+A) has
+B) does
+C) is
+D) have
+CORRECT: D — have
+EXPLANATION: Present perfect — subject 'they' (plural) takes 'have'.
+--------------------------------------------------------------------
+
+Q82: "Information such as numbers and details about people"
+A) courses
+B) data
+C) news
+D) identification
+CORRECT: B — data
+EXPLANATION: Definition of 'data'.
+--------------------------------------------------------------------
+
+Q83: What ______ your total spending on software last year?
+A) are
+B) be
+C) is
+D) was
+CORRECT: D — was
+EXPLANATION: Past simple — 'last year' indicates past tense; singular subject → 'was'.
+--------------------------------------------------------------------
+
+Q84: If I_____ here I ______ you. (Second Conditional)
+A) are / helping
+B) were / would help
+C) was / helps
+D) would be / helped
+CORRECT: B — were / would help
+EXPLANATION: Second conditional — "If + past simple (were), would + base verb".
+--------------------------------------------------------------------
+
+Q85: Our products include office software such as ……………applications. We have recently …….a range of cloud computing services.
+A) database /has launched
+B) spreadsheet and database /launch
+C) spreadsheet and database /launched
+D) spreadsheet /have launched
+CORRECT: C — spreadsheet and database / launched
+EXPLANATION: Office software = spreadsheet and database; "have recently launched" = present perfect.
+--------------------------------------------------------------------
+
+Q86: We __________ any more memory in computers because _________.
+A) needs put/they are already empty.
+B) puts/it has already completed.
+C) should to put/it is not full yet.
+D) can't put/they are already full.
+CORRECT: D — can't put / they are already full
+EXPLANATION: Logical sentence — can't add more memory because computers are already full.
+--------------------------------------------------------------------
+
+Q87: NAS (_______attached storage) device is a collection of drives in a single box, accessed ________a network and thus more flexible than a device_______ to only one computer.
+A) nuclear, via, deleted
+B) nice, under, had
+C) network, through, attached
+D) number, by, used
+CORRECT: C — network / through / attached
+EXPLANATION: NAS = Network Attached Storage; accessed through a network; attached to one computer.
+--------------------------------------------------------------------
+
+Q88: Each ________version of software _________money, minor versions are free for __________ holders.
+A) main /sold/tool
+B) minor /create/hardware
+C) minor/promise/requirement
+D) major/ costs/licence
+CORRECT: D — major / costs / licence
+EXPLANATION: Software pricing — major versions cost money; minor updates free for licence holders.
+--------------------------------------------------------------------
+
+Q89: You _____ to go to the canteen to eat.
+A) can
+B) should
+C) have
+D) must
+CORRECT: C — have
+EXPLANATION: "Have to" expresses obligation/necessity (you have to go to the canteen).
+--------------------------------------------------------------------
+
+Q90: Each computer is linked to several others. Which type of network?
+A) Star
+B) Ring
+C) Mesh
+D) Bus
+CORRECT: C — Mesh
+EXPLANATION: Network topology — Mesh network: each computer connects to several others.
+--------------------------------------------------------------------
+
+Q91: "Install on many computers at the same time"
+A) deploy
+B) log
+C) reset
+D) crash
+CORRECT: A — deploy
+EXPLANATION: IT vocabulary — 'deploy' means to install/distribute software across many computers.
+--------------------------------------------------------------------
+
+Q92: People say Bioshock is ____________ game than Skyrim.
+A) the exciting
+B) excite
+C) excitement
+D) more exciting
+CORRECT: D — more exciting
+EXPLANATION: Comparative adjective — 'more exciting' (than) for comparison of two things.
+--------------------------------------------------------------------
+
+Q93: What does B2B stand for?
+A) business to business
+B) business to budget
+C) business to buying
+D) business to bosses
+CORRECT: A — business to business
+EXPLANATION: Abbreviation — B2B = Business to Business (commerce between companies).
+--------------------------------------------------------------------
+
+Q94: "Think about something very carefully, step by step"
+A) debug
+B) analyze
+C) approve
+D) detail
+CORRECT: B — analyze
+EXPLANATION: Vocabulary — to analyze means to examine carefully and methodically.
+--------------------------------------------------------------------
+
+Q95: "The person who controls meetings; useful for running the meeting smoothly and keeping it focused"
+A) a person who cares for the sick or infirm
+B) a person who acts in a play, movie, television show, etc.
+C) the person who controls meetings; useful for running the meeting smoothly and keeping it focused
+D) a list of points to talk about at a meeting
+CORRECT: C — the person who controls meetings...
+EXPLANATION: Definition of 'chairperson'.
+--------------------------------------------------------------------
+
+Q96: "Start again"
+A) Start again
+B) Split a hard drive
+C) A series of action to do something
+D) Settings for a user
+CORRECT: A — Start again
+EXPLANATION: Definition of 'Restart'.
+--------------------------------------------------------------------
+
+Q97: Choose the appropriate symbol for the word: dash
+A) -
+B) /
+C) ,
+D) ?
+CORRECT: A — -
+EXPLANATION: A dash is the symbol — (hyphen/dash).
+--------------------------------------------------------------------
+
+Q98: A system administrator_____________.
+A) makes notes during the meeting
+B) deploys new software, looks after network security, sets up users accounts, updates software
+C) designs the website
+D) plans and organizes the resources to complete a project
+CORRECT: B — deploys new software, looks after network security, sets up users accounts, updates software
+EXPLANATION: Job role — system administrator responsibilities.
+--------------------------------------------------------------------
+
+Q99: Find the passive voice: "The customer requires a dynamic, exciting website."
+A) A dynamic, exciting website will be required.
+B) A dynamic, exciting website is required.
+C) The customer required a dynamic, exciting website.
+D) A dynamic, exciting website was required.
+CORRECT: B — A dynamic, exciting website is required.
+EXPLANATION: Present simple passive — original is present tense, so passive is "is required".
+--------------------------------------------------------------------
+
+Q100: At Digital World we proudly design ……………. games in the world. We are …..every day by the great feedback we get from our ……people.
+A) not popular/ excited/ favorite
+B) the more popular/ exciting/ excited
+C) most popular/ excited/ beautiful
+D) the most popular/ excited/ favorite
+CORRECT: D — the most popular / excited / favorite
+EXPLANATION: Superlative 'the most popular'; 'we are excited' (passive emotion); 'favorite people'.
+--------------------------------------------------------------------
+
+Q101: What is Tiered Pricing?
+A) a software application that enables a user to save
+B) It has at least two levels of the software product, each level has a different price and may have a different feature set
+C) It is a way to encourage shoppers to buy larger quantities of a product by applying discounts based on quantity
+D) It is the practice of offering a basic set of services for free, and enhanced features for a fee
+CORRECT: B — It has at least two levels of the software product, each level has a different price and may have a different feature set
+EXPLANATION: Definition of Tiered Pricing in software business.
+--------------------------------------------------------------------
+
+Q102: If the phone ….. an e-book reader, users can ….. books anywhere. (Zero conditional)
+A) has/ read
+B) has/reads
+C) has/reading
+D) have/read
+CORRECT: A — has / read
+EXPLANATION: Zero conditional — "If + present simple, present simple" → has / read.
+--------------------------------------------------------------------
+
+Q103: What are the responsibilities of a system administrator?
+A) To write software, to sell software
+B) To look after network security, to deploy new software
+C) To work on a helpdesk, to write software
+D) To design the database, to update the software
+CORRECT: B — To look after network security, to deploy new software
+EXPLANATION: System administrator duties — network security and software deployment.
+--------------------------------------------------------------------
+
+Q104: While we ______ for the train, it started to rain.
+A) has waited
+B) was waiting
+C) waiting
+D) were waiting
+CORRECT: D — were waiting
+EXPLANATION: Past continuous with 'while' — plural subject 'we' → 'were waiting'.
+--------------------------------------------------------------------
+
+Q105: "The duty of taking care of something or somebody"
+A) figure out
+B) to look for
+C) to write specification
+D) to be responsible for
+CORRECT: D — to be responsible for
+EXPLANATION: Vocabulary — 'to be responsible for' = the duty of taking care.
+--------------------------------------------------------------------
+
+Q106: "Power socket" — find word with same meaning.
+A) Power cable
+B) Power supply unit
+C) Electricity socket
+D) Connector
+CORRECT: C — Electricity socket
+EXPLANATION: Synonym — power socket = electricity socket.
+--------------------------------------------------------------------
+
+Q107: In Britain people _____ on the right.
+A) drove
+B) is driving
+C) drive
+D) drives
+CORRECT: C — drive
+EXPLANATION: Present simple for general facts/habits — "people drive" (plural, base form).
+NOTE: Actually in Britain people drive on the LEFT, but the question tests grammar, not geography. The correct grammatical form is 'drive'.
+--------------------------------------------------------------------
+
+Q108: "Change, set again"
+A) install
+B) reset
+C) deploy
+D) check
+CORRECT: B — reset
+EXPLANATION: Vocabulary — 'reset' means to change or set again to default state.
+--------------------------------------------------------------------
+
+Q109: What is a DRM?
+A) Digital Right Management
+B) Digital Right Manager
+C) Digital RAM Management
+D) Digital Run Management
+CORRECT: A — Digital Right Management
+EXPLANATION: Abbreviation — DRM = Digital Rights Management.
+--------------------------------------------------------------------
+
+Q110: What does HTML stand for?
+A) Hypertext Markup Language
+B) Hypertext Mention Language
+C) Hypertext Measure Language
+D) Hypertext Monthly Language
+CORRECT: A — Hypertext Markup Language
+EXPLANATION: Abbreviation — HTML = HyperText Markup Language.
+--------------------------------------------------------------------
+
+Q111: Lindsay _____ not been to France.
+A) is
+B) have
+C) has
+D) having
+CORRECT: C — has
+EXPLANATION: Present perfect — third person singular (Lindsay) → 'has'.
+--------------------------------------------------------------------
+
+Q112: "A list of points to talk about at a meeting"
+A) a list of products to buy
+B) a list of points to talk about at a meeting
+C) a record of what people talked about and decided at a meeting
+D) a person who controls the meeting
+CORRECT: B — a list of points to talk about at a meeting
+EXPLANATION: Definition of 'agenda'.
+--------------------------------------------------------------------
+
+Q113: Press F2 while rebooting the computer…….
+A) to enter the BIOS
+B) to use different partitions for different purposes
+C) so that the computer can play
+D) because it needs to know some information, such as where you are
+CORRECT: A — to enter the BIOS
+EXPLANATION: IT knowledge — pressing F2 during reboot enters the BIOS setup.
+--------------------------------------------------------------------
+
+Q114: PIN stands for…
+A) Personal Independent Number
+B) Personal Individual Number
+C) Personal Identification Number
+D) Personal Important Number
+CORRECT: C — Personal Identification Number
+EXPLANATION: Abbreviation — PIN = Personal Identification Number.
+--------------------------------------------------------------------
+
+Q115: "A collection of drives in a single box, accessed through a network"
+A) A device people wear on their heads that includes a microphone
+B) Part of a laptop used instead of a mouse for moving the cursor
+C) A collection of drives in a single box, accessed through a network
+D) A device has functions such as scanning, copying and/or faxing
+CORRECT: C — A collection of drives in a single box, accessed through a network
+EXPLANATION: Definition of 'Network Attached Storage' (NAS).
+--------------------------------------------------------------------
+
+Q116: What is ______________ place you have ever been to?
+A) most interested
+B) the most interesting
+C) the most interest
+D) less interesting
+CORRECT: B — the most interesting
+EXPLANATION: Superlative — 'the most interesting' (adjective form, not noun).
+--------------------------------------------------------------------
+
+Q117: "An important stage in a project"
+A) the final version of software
+B) the second stage of software
+C) the first stage of testing software
+D) an important stage in a project
+CORRECT: D — an important stage in a project
+EXPLANATION: Definition of 'milestone'.
+--------------------------------------------------------------------
+
+Q118: Optical drive is a generic name for devices that _______ and _________ data from CDs, DVDs or Blu-ray.
+A) reads /delete
+B) runs / carry out
+C) read / write
+D) read/ to create
+CORRECT: C — read / write
+EXPLANATION: Optical drives read and write data from/to CDs, DVDs, Blu-ray.
+--------------------------------------------------------------------
+
+Q119: I want you ___ the woman _____ taught me how to drive.
+A) met/where
+B) meet/which
+C) meets/whose
+D) to meet/who
+CORRECT: D — to meet / who
+EXPLANATION: "want + object + to infinitive" → 'to meet'; relative pronoun for person → 'who'.
+--------------------------------------------------------------------
+
+Q120: A: _____ you check the formulae in the spreadsheet? B: Yes I did. I _______ one mistake. The others _____ all fine.
+A) does, done, was
+B) have, founded, are
+C) did, found, were
+D) do, did, have
+CORRECT: C — did / found / were
+EXPLANATION: Past simple throughout — "Did you check?", "I found one mistake", "The others were fine."
+--------------------------------------------------------------------
+
+====================================================================
+SUMMARY — NETWORK TOPOLOGIES (for quick reference)
+====================================================================
+Star    → each computer connects to a CENTRAL SERVER/HUB
+Bus     → each computer connects to a CENTRAL CABLE
+Ring    → each computer connects to TWO OTHERS (in a ring)
+Mesh    → each computer connects to SEVERAL OTHERS
+
+====================================================================
+SUMMARY — KEY ABBREVIATIONS
+====================================================================
+OCR  = Optical Character Recognition
+GUI  = Graphical User Interface
+CAD  = Computer Aided Design
+MCU  = Multipoint Control Unit
+FAQ  = Frequently Asked Questions
+B2B  = Business to Business
+DRM  = Digital Rights Management
+HTML = HyperText Markup Language
+PIN  = Personal Identification Number
+NAS  = Network Attached Storage
+CAL  = Computer Assisted Learning
+
+====================================================================
+SUMMARY — JOB ROLES IN IT
+====================================================================
+Support Technician     → sets up computers, installs software, keeps everything working
+System Administrator   → deploys software, network security, user accounts, updates
+Project Manager        → responsible for IT projects, planning, ensuring deadlines/budget
+Software Developer     → writes/develops software
+Database Administrator → designs and maintains databases
+
+====================================================================
+END OF KNOWLEDGE BASE
+====================================================================
